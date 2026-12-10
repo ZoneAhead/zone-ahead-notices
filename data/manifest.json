@@ -1,0 +1,79 @@
+{
+"files": {
+"geo/NSW.json": {
+"sha": "e9b4fb889b347ad1f8efc4349d3a7665ccb70d55ac2c5acea3797fa650bc7f8a",
+"size": 1782950
+},
+"geo/QLD.json": {
+"sha": "bc0cbf3018a1d894944960c2c2e78fa9ef6bfd4973fe03e5655a9a5974168481",
+"size": 1089231
+},
+"geo/SA.json": {
+"sha": "e4f3c95e88a457c16cffeddff241f1a5a0d2365b743683daa78d856753b14e4c",
+"size": 844610
+},
+"geo/VIC.json": {
+"sha": "f8c086ec944e7c9a5c3425d7723308461325183b039aea13194d2b4680ac6662",
+"size": 996781
+},
+"geo/lim-ACT.json": {
+"sha": "c4a0aba35d6afb8cec1b3c1c2ba9c485c9bd8e92bc47ea23044e5b0f99154c8b",
+"size": 11220
+},
+"geo/lim-NSW.json": {
+"sha": "7ac5590060d05f6b89b2de6322fa52e77907473316e7615da96f880b6b802111",
+"size": 480576
+},
+"geo/lim-QLD.json": {
+"sha": "8c32a5cfcc80fee4c75362b8cb30fbcb50249576af2276c3d1220b89e116a9a9",
+"size": 331835
+},
+"geo/lim-SA.json": {
+"sha": "6fea4a2246861cb4dd5fb045f07d5d5bbca9d92fe946705c77aa0ebab1e3c744",
+"size": 279803
+},
+"geo/lim-VIC.json": {
+"sha": "4019b189e40d01da3c2c6c8dfce9e76c20fe08cfc6ab3fa6457275c6d042bab5",
+"size": 306866
+},
+"geo/lim-fixed.json": {
+"sha": "b66b84d277369c2088377affd55dfc31b0b5e06fa9a073a7a8b3db5e20a5564f",
+"size": 40362
+},
+"geo/mw-ACT.json": {
+"sha": "16be1e55fac564676c970775d546f08af4b2b2cdb9820aa270a1838acaa36ef5",
+"size": 20350
+},
+"geo/mw-NSW.json": {
+"sha": "075edd343fefddc8ebd029180d717e9c006272804604049edc53e08f91b6b6aa",
+"size": 296935
+},
+"geo/mw-QLD.json": {
+"sha": "c37c66396b3618ef18d4dd3602508edc68af832bad91b3c6601d04b73ce8cf00",
+"size": 144365
+},
+"geo/mw-SA.json": {
+"sha": "7ef4d45ee74fbdd76aa129c51c8e86ebd82eeb1828a4c6a9bf5811b795cddfbd",
+"size": 25959
+},
+"geo/mw-VIC.json": {
+"sha": "fcc176be73a134d92f02e0a3bdd483a22188ad902a131eed94a68e0a6482efef",
+"size": 158352
+},
+"geo/parking-mel.json": {
+"sha": "65577b10bb7cbba7a3d3cc86292ead75ce03271d6bf17dd156342494fc47a804",
+"size": 717901
+},
+"native-zones.json": {
+"sha": "7f7dc257930e773cff2db6a3ac0c4c73a2d50a016c2ecca0f20e94e643afea47",
+"size": 6156246
+}
+},
+"format": 1,
+"lines": {
+"sha": "b2c2378c6c956b473d1a170a307c4afd86d6ee9a402e3d9eb651ac7ac7963ed1",
+"size": 1245692
+},
+"month": "October 2026",
+"version": 1796865841
+}

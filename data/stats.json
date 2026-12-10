@@ -1,0 +1,25 @@
+{
+ "version": 1796865841,
+ "made": "2026-12-10 12:24 AEDT",
+ "month": "October 2026",
+ "mobile": {
+  "VIC": 2078,
+  "NSW": 3265,
+  "QLD": 2386,
+  "SA": 4080,
+  "ACT": 1206
+ },
+ "fixed": {
+  "VIC": 687,
+  "NSW": 447,
+  "QLD": 201,
+  "SA": 181,
+  "ACT": 145,
+  "WA": 69,
+  "TAS": 4,
+  "NT": 20
+ },
+ "engine": 14725,
+ "vicAdded": [],
+ "vicRemoved": []
+}
