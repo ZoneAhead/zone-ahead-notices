@@ -1,13 +1,13 @@
 {
- "version": 1797253678,
- "made": "2026-12-14 13:07 UTC",
+ "version": 1797301141,
+ "made": "2026-12-15 02:19 UTC",
  "month": "December 2026",
  "mobile": {
-  "VIC": 2077,
+  "VIC": 2074,
   "NSW": 3265,
   "QLD": 2386,
-  "SA": 4097,
-  "ACT": 1206
+  "SA": 4092,
+  "ACT": 1195
  },
  "fixed": {
   "VIC": 687,
@@ -19,31 +19,31 @@
   "TAS": 4,
   "NT": 20
  },
- "engine": 14741,
+ "engine": 14722,
  "vicAdded": [],
- "vicRemoved": [],
+ "vicRemoved": [
+  "Diggers Rest-Coimadai Road, Toolern Vale",
+  "Gisborne-Melton Road, Kurunjang",
+  "Mansfield-Whitfield Road, Bridge Creek"
+ ],
  "changes": {
   "SA": {
-   "added": [
-    "Anderson Road, Loxton North",
-    "Badcoe Road, Loxton",
-    "Craighill Road, St Georges",
-    "Flinders Highway, Fountain",
-    "Foster Road, Pinnaroo",
-    "Karoonda Highway, Murray Bridge East",
-    "Kingborn Avenue, Seaton",
-    "Lockwood Road, Erindale",
-    "McIntyre Road, Gulfview Heights",
-    "Mitchell Avenue, Murray Bridge East",
-    "Mitchell Avenue, Riverglades",
-    "Railway Terrace, Pinnaroo",
-    "Ral Ral Avenue, Renmark West",
-    "Stebonheath Road, Munno Para",
-    "Stuart Highway, Port Augusta West",
-    "Sturt Highway, Renmark South",
-    "Western Approach Road, Duck Ponds"
-   ],
-   "removed": []
+   "added": [],
+   "removed": [
+    "Black Top Road, One Tree Hill",
+    "Le Fevre Terrace, North Adelaide",
+    "O G Road, Klemzig",
+    "O'sullivan Beach Road, Morphett Vale",
+    "Victor Harbor-Goolwa Road, Middleton"
+   ]
+  },
+  "VIC": {
+   "added": [],
+   "removed": [
+    "Diggers Rest-Coimadai Road, Toolern Vale",
+    "Gisborne-Melton Road, Kurunjang",
+    "Mansfield-Whitfield Road, Bridge Creek"
+   ]
   }
  }
 }
