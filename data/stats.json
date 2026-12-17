@@ -1,12 +1,12 @@
 {
- "version": 1797301141,
- "made": "2026-12-15 02:19 UTC",
+ "version": 1797478282,
+ "made": "2026-12-17 03:31 UTC",
  "month": "December 2026",
  "mobile": {
   "VIC": 2074,
   "NSW": 3265,
   "QLD": 2386,
-  "SA": 4092,
+  "SA": 4095,
   "ACT": 1195
  },
  "fixed": {
@@ -19,31 +19,17 @@
   "TAS": 4,
   "NT": 20
  },
- "engine": 14722,
+ "engine": 14725,
  "vicAdded": [],
- "vicRemoved": [
-  "Diggers Rest-Coimadai Road, Toolern Vale",
-  "Gisborne-Melton Road, Kurunjang",
-  "Mansfield-Whitfield Road, Bridge Creek"
- ],
+ "vicRemoved": [],
  "changes": {
   "SA": {
-   "added": [],
-   "removed": [
-    "Black Top Road, One Tree Hill",
-    "Le Fevre Terrace, North Adelaide",
-    "O G Road, Klemzig",
-    "O'sullivan Beach Road, Morphett Vale",
-    "Victor Harbor-Goolwa Road, Middleton"
-   ]
-  },
-  "VIC": {
-   "added": [],
-   "removed": [
-    "Diggers Rest-Coimadai Road, Toolern Vale",
-    "Gisborne-Melton Road, Kurunjang",
-    "Mansfield-Whitfield Road, Bridge Creek"
-   ]
+   "added": [
+    "Ferries McDonald Road, Monarto South",
+    "Jubilee Way, Wynn Vale",
+    "Victoria Terrace, Williamstown"
+   ],
+   "removed": []
   }
  }
 }
