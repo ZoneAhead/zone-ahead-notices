@@ -1,6 +1,6 @@
 {
- "version": 1797478282,
- "made": "2026-12-17 03:31 UTC",
+ "version": 1797647677,
+ "made": "2026-12-19 02:34 UTC",
  "month": "December 2026",
  "mobile": {
   "VIC": 2074,
@@ -22,14 +22,5 @@
  "engine": 14725,
  "vicAdded": [],
  "vicRemoved": [],
- "changes": {
-  "SA": {
-   "added": [
-    "Ferries McDonald Road, Monarto South",
-    "Jubilee Way, Wynn Vale",
-    "Victoria Terrace, Williamstown"
-   ],
-   "removed": []
-  }
- }
+ "changes": {}
 }
