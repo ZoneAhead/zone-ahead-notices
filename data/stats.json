@@ -1,13 +1,13 @@
 {
- "version": 1797647677,
- "made": "2026-12-19 02:34 UTC",
+ "version": 1797819898,
+ "made": "2026-12-21 02:24 UTC",
  "month": "December 2026",
  "mobile": {
   "VIC": 2074,
   "NSW": 3265,
   "QLD": 2386,
   "SA": 4095,
-  "ACT": 1195
+  "ACT": 1200
  },
  "fixed": {
   "VIC": 687,
@@ -19,8 +19,18 @@
   "TAS": 4,
   "NT": 20
  },
- "engine": 14725,
+ "engine": 14730,
  "vicAdded": [],
  "vicRemoved": [],
- "changes": {}
+ "changes": {
+  "ACT": {
+   "added": [
+    "Armbruster Street, Gordon",
+    "Dalley Crescent, Latham",
+    "Lhotsky Street, Chanwood",
+    "Vansittart Crescent, Kambah"
+   ],
+   "removed": []
+  }
+ }
 }
