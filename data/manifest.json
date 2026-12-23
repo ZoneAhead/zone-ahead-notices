@@ -65,15 +65,15 @@
 "size": 717901
 },
 "native-zones.json": {
-"sha": "c329c8440b659ea22f6e7b4ab87dc53d4d0bb57c51b728048431b4adf334830a",
+"sha": "371f013c042d15f6b03cccf1440f8de4b8f56073ab50fa1cb8c3451022573675",
 "size": 6164216
 }
 },
 "format": 1,
 "lines": {
-"sha": "55e28c07bdfa349486a203ed5fb12a525d24e528e2e0e374239aa1c9b118b972",
+"sha": "3f0a46f58a263b17502b8fe089cd30ac3067fde95bedf53eba1574d7ff57543b",
 "size": 1272696
 },
 "month": "December 2026",
-"version": 1797819898
+"version": 1797997567
 }
