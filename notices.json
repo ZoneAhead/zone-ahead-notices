@@ -1,5 +1,103 @@
 {
-  "updated": "2026-11-05",
+  "updated": "2026-12-24",
   "about": "Road safety notices shown in Zone Ahead. Only approved notices go here: each one arrives as a pull request from the daily check, and merging it publishes it. area.type: 'state' with state VIC, NSW, QLD, SA or ACT; 'circles' ([{lat, lon, km, name}]) or 'box' (n, s, e, w), which also need a top-level 'state' for the push alert. Times include the local offset: +11:00 for Melbourne, Sydney and Canberra summer time, +10:00 for Brisbane, +10:30 for Adelaide summer time. Add \"push\": false to show a notice in the app without a push alert.",
-  "notices": []
+  "notices": [
+    {
+      "id": "roadwise-vic-2026",
+      "title": "Operation Roadwise",
+      "when": "17 Dec to 1 Jan, across Victoria",
+      "starts": "2026-12-17T00:00:00+11:00",
+      "ends": "2027-01-02T00:00:00+11:00",
+      "area": {
+        "type": "state",
+        "state": "VIC"
+      },
+      "text": "Victoria Police are running Operation Roadwise across metropolitan and regional Victoria from 17 December to 1 January, focusing on impaired driving, speeding, distraction, fatigue and seatbelts over the Christmas and New Year period. Please drive safely.",
+      "source": {
+        "title": "Victoria Police: 86 impaired drivers caught during weekend freeway blitz (13 Dec 2026)",
+        "url": "https://www.police.vic.gov.au/86-impaired-drivers-caught-during-weekend-freeway-blitz"
+      }
+    },
+    {
+      "id": "double-demerits-nsw-christmas-2026",
+      "title": "Christmas double demerits",
+      "when": "24 Dec to 3 Jan, across NSW",
+      "starts": "2026-12-24T00:00:00+11:00",
+      "ends": "2027-01-04T00:00:00+11:00",
+      "area": {
+        "type": "state",
+        "state": "NSW"
+      },
+      "text": "Double demerit points apply across NSW from Thursday 24 December to the end of Sunday 3 January, with extra traffic expected over the Christmas and New Year holidays. Please drive safely.",
+      "source": {
+        "title": "NSW Government release on Operation Christmas and New Year 2026 (National Tribune, 23 Dec 2026)",
+        "url": "https://www.nationaltribune.com.au/minns-labor-government-urges-drivers-to-slow-down-this-christmas-period-as-nsw-police-launch-high-visibility-road-safety-operation"
+      }
+    },
+    {
+      "id": "christmas-new-year-nsw-2026",
+      "title": "Operation Christmas and New Year",
+      "when": "Until Sunday 3 January, across NSW",
+      "ends": "2027-01-04T00:00:00+11:00",
+      "area": {
+        "type": "state",
+        "state": "NSW"
+      },
+      "push": false,
+      "text": "NSW Police are running Operation Christmas and New Year 2026 across the state until Sunday 3 January, targeting drink and drug driving, speeding, distraction, fatigue, seatbelt offences and dangerous driving. Please drive safely.",
+      "source": {
+        "title": "NSW Government release on Operation Christmas and New Year 2026 (National Tribune, 23 Dec 2026)",
+        "url": "https://www.nationaltribune.com.au/minns-labor-government-urges-drivers-to-slow-down-this-christmas-period-as-nsw-police-launch-high-visibility-road-safety-operation"
+      }
+    },
+    {
+      "id": "mistletoe-qld-2026",
+      "title": "Operation Mistletoe",
+      "when": "12 Dec to 29 Jan, across Queensland",
+      "starts": "2026-12-12T00:00:00+10:00",
+      "ends": "2027-01-30T00:00:00+10:00",
+      "area": {
+        "type": "state",
+        "state": "QLD"
+      },
+      "text": "Queensland Police are running Operation Mistletoe statewide from 12 December to 29 January, with highly visible patrols, roadside breath and drug testing and speed checks over the Christmas and school holidays. Please drive safely.",
+      "source": {
+        "title": "Queensland Police News: Unopened gifts a stark reminder as police launch Operation Mistletoe (11 Dec 2026)",
+        "url": "https://mypolice.qld.gov.au/news/2026/12/11/unopened-gifts-a-stark-reminder-as-police-launch-operation-mistletoe/"
+      },
+      "credit": "© State of Queensland (Queensland Police Service)"
+    },
+    {
+      "id": "safe-holidays-sa-2026",
+      "title": "Operation Safe Holidays",
+      "when": "11 Dec to 3 Jan, across South Australia",
+      "starts": "2026-12-11T00:00:00+10:30",
+      "ends": "2027-01-04T00:00:00+10:30",
+      "area": {
+        "type": "state",
+        "state": "SA"
+      },
+      "text": "South Australia Police are running Operation Safe Holidays across metropolitan and regional South Australia until 3 January, targeting speeding, drink and drug driving, distraction, seatbelts and dangerous driving. Please drive safely.",
+      "source": {
+        "title": "National Tribune: Greatest gift this Christmas is getting home safely (SA Police, 23 Dec 2026)",
+        "url": "https://www.nationaltribune.com.au/greatest-gift-this-christmas-is-getting-home-safely"
+      }
+    },
+    {
+      "id": "double-demerits-act-christmas-2026",
+      "title": "Christmas double demerits",
+      "when": "24 Dec to 3 Jan, across the ACT",
+      "starts": "2026-12-24T00:00:00+11:00",
+      "ends": "2027-01-04T00:00:00+11:00",
+      "area": {
+        "type": "state",
+        "state": "ACT"
+      },
+      "text": "Double demerit points apply across the ACT from Thursday 24 December to the end of Sunday 3 January, covering offences caught by fixed and mobile cameras. Please drive safely.",
+      "source": {
+        "title": "Our Canberra: Do you know how to drive safely these summer holidays? (December 2026)",
+        "url": "https://www.act.gov.au/our-canberra/latest-news/2026/december/do-you-know-how-to-drive-safely-these-summer-holidays"
+      }
+    }
+  ]
 }
