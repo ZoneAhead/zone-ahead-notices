@@ -1,10 +1,10 @@
 {
- "version": 1797997567,
- "made": "2026-12-23 03:46 UTC",
+ "version": 1798155894,
+ "made": "2026-12-24 23:44 UTC",
  "month": "December 2026",
  "mobile": {
   "VIC": 2074,
-  "NSW": 3265,
+  "NSW": 3264,
   "QLD": 2386,
   "SA": 4095,
   "ACT": 1200
@@ -19,8 +19,20 @@
   "TAS": 4,
   "NT": 20
  },
- "engine": 14730,
+ "engine": 14729,
  "vicAdded": [],
  "vicRemoved": [],
- "changes": {}
+ "changes": {
+  "NSW": {
+   "added": [
+    "Brabham Way, Orange",
+    "Darling Causeway, Bell, Mount Victoria"
+   ],
+   "removed": [
+    "Blowes Road, Orange",
+    "Darling Causeway, Mount Victoria",
+    "Southern Feeder Road, Orange"
+   ]
+  }
+ }
 }
