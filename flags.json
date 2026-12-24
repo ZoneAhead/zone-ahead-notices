@@ -5,6 +5,6 @@
     "avg-dial": {"ios": "on", "android": "off", "minBuild": {"ios": 48}},
     "drive-summary": {"ios": "on", "android": "on"},
     "my-vehicle": {"ios": "on", "android": "off", "minBuild": {"ios": 48}},
-    "review-ask": {"ios": "off", "android": "off", "minBuild": {"ios": 48}}
+    "review-ask": {"ios": "on", "android": "off", "minBuild": {"ios": 48}}
   }
 }
