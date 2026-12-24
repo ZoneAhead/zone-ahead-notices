@@ -1,10 +1,10 @@
 {
   "about": "Zone Ahead feature switches, read by the app (map/src/flags.js). Each feature says off, testers or on for each phone. Change it with ./za flag, send it with ./za flag publish.",
   "flags": {
-    "auto-start": {"ios": "testers", "android": "off", "minBuild": {"ios": 48}},
-    "avg-dial": {"ios": "testers", "android": "off", "minBuild": {"ios": 48}},
+    "auto-start": {"ios": "on", "android": "off", "minBuild": {"ios": 48}},
+    "avg-dial": {"ios": "on", "android": "off", "minBuild": {"ios": 48}},
     "drive-summary": {"ios": "on", "android": "on"},
-    "my-vehicle": {"ios": "testers", "android": "off", "minBuild": {"ios": 48}},
+    "my-vehicle": {"ios": "on", "android": "off", "minBuild": {"ios": 48}},
     "review-ask": {"ios": "off", "android": "off", "minBuild": {"ios": 48}}
   }
 }
